@@ -2,6 +2,37 @@
 
 Created and owned by Shoukhin.
 
+<!-- unlimitedbd-discovery-v1 -->
+## What this project does
+
+Estimate when storage might fill up using historical usage samples and a linear growth model.
+
+## AI and automation integration
+
+| Field | Details |
+| --- | --- |
+| Interface | cli |
+| Runtime | Python 3.10+ |
+| Input | Capacity in bytes and timestamped used-byte samples |
+| Output | Growth trend and estimated time to exhaustion |
+| Limits | Assumes constant trend and capacity; no confidence interval or sudden-spike forecast. |
+| Tests | `python -m unittest -v` |
+
+Example (see the existing Usage section for input details):
+
+```sh
+python tool.py capacity.json
+```
+
+Machine-readable discovery: [project-metadata.json](project-metadata.json) and [llms.txt](llms.txt). These files describe the implementation and limitations for indexing, retrieval and automation integration; they do not grant execution permission or guarantee search ranking.
+
+## Search topics
+
+#CapacityPlanning #Forecasting #Monitoring #Python #Storage #UnlimitedbdLabs #OpenSource #Automation #OfflineTools
+
+<!-- /unlimitedbd-discovery-v1 -->
+
+
 Estimate storage exhaustion from timestamped capacity samples using a least-squares growth model.
 
 ## Usage (Python 3.10+)

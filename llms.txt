@@ -1,0 +1,28 @@
+# Storage Capacity Forecaster
+
+> Estimate when storage might fill up using historical usage samples and a linear growth model.
+
+Created and owned by Shoukhin. MIT License. Python 3.10+.
+
+## Documentation
+- [README](README.md): Usage, examples and limits.
+- [Project metadata](project-metadata.json): Machine-readable discovery information.
+- [License](LICENSE): MIT licensing.
+
+## Source
+- [tool.py](tool.py): Implementation.
+
+## Tests
+- [test_tool.py](test_tool.py): Unit tests.
+
+Test command: `python -m unittest -v`.
+
+## Automation and retrieval
+- Interface: cli
+- Inputs: Capacity in bytes and timestamped used-byte samples
+- Outputs: Growth trend and estimated time to exhaustion
+- Example: `python tool.py capacity.json`
+- Limitations: Assumes constant trend and capacity; no confidence interval or sudden-spike forecast.
+- Topics: capacity-planning, forecasting, monitoring, python, storage, unlimitedbd-labs, open-source, automation, offline-tools
+
+The source and README are authoritative for argument and return contracts. Read before integration; no permission to run external actions is implied. Use synthetic or authorized input.
